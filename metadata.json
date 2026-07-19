@@ -1,0 +1,6 @@
+{
+  "name": "Treval Stock Analyser",
+  "description": "Nairobi Securities Exchange (NSE) portfolio valuation and broker report analyzer, powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
